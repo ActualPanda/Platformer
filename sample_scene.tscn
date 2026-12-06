@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cvmpd534v3xkg"]
+
+[ext_resource type="PackedScene" uid="uid://ccmoa5gptopj2" path="res://Assets/Prefabs/player.tscn" id="1_k4liu"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_uud5k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_uud5k"]
+size = Vector2(1, 1)
+
+[node name="SampleScene" type="Node2D" unique_id=858003274]
+
+[node name="Floor" type="MeshInstance2D" parent="." unique_id=2037887115]
+position = Vector2(-6.4999228, 301)
+scale = Vector2(1185.0001, 48.5)
+mesh = SubResource("QuadMesh_uud5k")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Floor" unique_id=897956822]
+visible = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor/StaticBody2D" unique_id=652265588]
+visible = false
+shape = SubResource("RectangleShape2D_uud5k")
+
+[node name="Floor2" type="MeshInstance2D" parent="." unique_id=1546196574]
+position = Vector2(524.60004, -18.87497)
+scale = Vector2(93.20008, 602.25)
+mesh = SubResource("QuadMesh_uud5k")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="Floor2" unique_id=689632273]
+visible = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Floor2/StaticBody2D" unique_id=242207299]
+visible = false
+shape = SubResource("RectangleShape2D_uud5k")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=287072525]
+
+[node name="Player" parent="." unique_id=737465554 instance=ExtResource("1_k4liu")]
